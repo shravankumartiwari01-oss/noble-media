@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Noble Media – Website Development Agency</title>
+<meta name="claude:search" content="Noble Media is a website development agency landing page. Visitors browse twelve sample industry websites (restaurant, salon, clinic, hotel and more), read services and FAQs, and send an enquiry. Premium royal blue, navy and gold design with light and dark themes.">
+<meta name="description" content="Noble Media builds professional, responsive websites for businesses. Explore industry demos and request your own website.">
+<meta property="og:title" content="Noble Media – Website Development Agency">
+<meta property="og:description" content="Professional, responsive websites for restaurants, salons, clinics, shops and more.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#fff;--bg2:#f1f5fc;--tx:#0b1b3a;--mu:#52617e;--pr:#1d4ed8;--gd:#c9a227;--cd:rgba(255,255,255,.75);--bd:#d9e2f3;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1328;--bg2:#101c3a;--tx:#eef3ff;--mu:#a5b4d4;--pr:#6b95ff;--gd:#e2b93b;--cd:rgba(22,34,66,.75);--bd:#25365f}}
+:root[data-theme="dark"]{--bg:#0a1328;--bg2:#101c3a;--tx:#eef3ff;--mu:#a5b4d4;--pr:#6b95ff;--gd:#e2b93b;--cd:rgba(22,34,66,.75);--bd:#25365f}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;transition:background .3s,color .3s}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;margin:0 0 .5em}
+a{color:var(--pr)}
+.w{max-width:1100px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:var(--cd);backdrop-filter:blur(12px);border-bottom:1px solid var(--bd)}
+nav{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{font:700 22px Georgia,serif;text-decoration:none;color:var(--tx)}.logo b{color:var(--gd)}
+.links{display:flex;gap:18px;align-items:center}.links a{text-decoration:none;color:var(--tx);font-size:15px}
+button,.btn{font:inherit;cursor:pointer;border-radius:10px;border:1px solid var(--bd);background:var(--bg2);color:var(--tx);padding:10px 18px;text-decoration:none;display:inline-block}
+.btn.p{background:linear-gradient(135deg,#1d4ed8,#1e3a8a);color:#fff;border:0}.btn.g{background:var(--gd);color:#0b1b3a;border:0;font-weight:600}
+:focus-visible{outline:3px solid var(--gd);outline-offset:2px}
+#mb{display:none}
+@media(max-width:800px){#mb{display:block}.links{display:none;position:absolute;top:62px;left:0;right:0;background:var(--bg);flex-direction:column;padding:16px;border-bottom:1px solid var(--bd)}.links.open{display:flex}}
+.hero{background:radial-gradient(circle at 80% 10%,#2b5be0 0,#0b1b3a 60%);color:#fff;padding:80px 0 70px}
+.hero h1{font-size:clamp(2rem,5vw,3.4rem);max-width:760px}.hero p{max-width:600px;color:#cdd8f3;font-size:18px}
+.mock{display:flex;gap:16px;align-items:flex-end;margin-top:40px}
+.mock div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:12px;backdrop-filter:blur(8px);padding:10px;animation:fl 4s ease-in-out infinite}
+.mock i{display:block;height:8px;border-radius:4px;background:rgba(255,255,255,.4);margin:6px 0}.mock i:first-child{background:var(--gd);width:50%}
+@keyframes fl{50%{transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+section{padding:64px 0}.alt{background:var(--bg2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.card{background:var(--cd);border:1px solid var(--bd);border-radius:16px;padding:20px;backdrop-filter:blur(8px)}
+.card.r{opacity:0;transform:translateY(18px);transition:.6s}.card.r.in{opacity:1;transform:none}
+.th{height:130px;border-radius:12px;display:grid;place-items:center;font-size:48px;margin-bottom:12px;color:#fff}
+.mu{color:var(--mu)}.tag{font-size:12px;color:var(--gd);letter-spacing:.1em;text-transform:uppercase}
+details{background:var(--cd);border:1px solid var(--bd);border-radius:12px;padding:14px 18px;margin-bottom:10px}summary{cursor:pointer;font-weight:600}
+label{display:block;font-size:14px;margin:12px 0 4px}input,select,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font:inherit}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:600px){.row{grid-template-columns:1fr}}
+footer{background:#0b1b3a;color:#cdd8f3;padding:48px 0 90px;font-size:14px}footer a{color:#e2b93b}
+#ck{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:40;max-width:560px;background:var(--bg);border:1px solid var(--bd);border-radius:14px;padding:16px;box-shadow:0 10px 40px rgba(0,0,0,.3);display:none}
+#top{position:fixed;right:16px;bottom:90px;display:none;z-index:30}
+.ban{background:#fff3cd;color:#5c4400;padding:10px 20px;font-size:14px;text-align:center}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.chips button[aria-pressed=true]{background:var(--pr);color:#fff}
+.view{display:none}.view.on{display:block}
+</style>
+</head>
+<body>
+<header><div class="w"><nav>
+<a class="logo" href="#home">Noble<b>Media</b></a>
+<button id="mb" aria-label="Menu" aria-expanded="false">☰</button>
+<div class="links" id="lk"><a href="#home">Home</a><a href="#demos">Demos</a><a href="#services">Services</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><button id="th" aria-label="Toggle dark mode">🌓</button></div>
+</nav></div></header>
+<main id="app"></main>
+<footer><div class="w">
+<div class="grid"><div><h3 style="color:#fff">Noble Media</h3><p>Email: <a href="mailto:noble.media111@gmail.com">noble.media111@gmail.com</a><br>Instagram: <a href="https://www.instagram.com/nobl.media_111/" rel="noopener" target="_blank">@nobl.media_111</a><br>Address: [ADD VERIFIED BUSINESS ADDRESS]</p></div>
+<div><b>Links</b><br><a href="#services">Services</a> · <a href="#demos">Website Demos</a> · <a href="#faq">FAQs</a> · <a href="#contact">Contact</a></div>
+<div><b>Legal</b><br><a href="#privacy">Privacy Policy</a> · <a href="#terms">Terms</a> · <a href="#cookies">Cookie Policy</a> · <a href="#grievance">Grievance Redressal</a><br><a href="#" id="cp">Cookie preferences</a></div>
+<div><b>Grievance Officer</b><br>Name: [ADD VERIFIED NAME]<br>Designation: Grievance Officer<br>Email: [ADD VERIFIED GRIEVANCE EMAIL]<br>Address: [ADD VERIFIED ADDRESS]</div></div>
+<p style="margin-top:24px">© <span id="yr"></span> Noble Media. Demo websites are samples, not real clients.</p></div></footer>
+<button id="top" class="btn g" aria-label="Back to top">↑</button>
+<div id="ck" role="dialog" aria-label="Cookie consent"><b>Cookies</b><p class="mu" style="margin:6px 0">We use only essential storage (your theme and this choice). No analytics or advertising cookies are used. <a href="#cookies">Cookie Policy</a></p>
+<div id="ckopt" hidden><label><input type="checkbox" checked disabled style="width:auto"> Essential (always on)</label><label><input type="checkbox" id="ana" style="width:auto"> Analytics (none currently active)</label><label><input type="checkbox" id="adv" style="width:auto"> Advertising (none currently active)</label><button class="btn p" id="sv">Save choices</button></div>
+<div id="ckb"><button class="btn p" id="ac">Accept All</button> <button id="rj">Reject Non-Essential</button> <button id="cu">Customize</button></div></div>
+<script>
+const EM="noble.media111@gmail.com";
+const D=[
+["restaurant","Restaurant","🍽️","#b4451f","#6b1d0a","Menus, food gallery, table reservations.","Menu",[["Starters","Paneer Tikka","Charred, mint chutney"],["Mains","Butter Chicken","Slow-simmered tomato gravy"],["Mains","Dal Makhani","Overnight black lentils"],["Desserts","Gulab Jamun","Warm, saffron syrup"]],"Saffron Table"],
+["salon","Salon & Beauty","💇","#b0457a","#5b1a3f","Services, pricing, gallery and appointment booking.","Services",[["Hair","Haircut & Style","from ₹ sample"],["Hair","Hair Colour","Consultation first"],["Skin","Facial","Deep cleanse"],["Skin","Bridal Package","Custom quote"]],"Bloom Beauty Studio"],
+["clinic","Clinic & Healthcare","🩺","#0e8a8a","#0b4f5c","Doctors, departments, appointment requests.","Departments",[["General","General Physician","Mon–Sat"],["Child","Paediatrics","By appointment"],["Dental","Dental Care","Check-ups"],["Skin","Dermatology","Consultations"]],"CareFirst Clinic"],
+["cafe","Cafe","☕","#8a5a35","#3e2616","Menu, ambience and location.","Menu",[["Coffee","Cold Brew","Slow steeped"],["Coffee","Cappuccino","Double shot"],["Bites","Banana Bread","Baked daily"],["Bites","Avocado Toast","Sourdough"]],"Brew & Bean"],
+["fashion","Clothing & Fashion","👗","#333a73","#12163a","Product catalogue with filters.","Collection",[["Women","Linen Kurta","₹ sample"],["Women","Block-print Dress","₹ sample"],["Men","Cotton Shirt","₹ sample"],["Men","Chino Trousers","₹ sample"]],"Thread & Co."],
+["hotel","Hotel & Resort","🏨","#1d6a96","#0b2f4a","Rooms, amenities and booking enquiry.","Rooms",[["Rooms","Deluxe Room","King bed, city view"],["Rooms","Family Suite","Two bedrooms"],["Amenities","Pool & Spa","Open daily"],["Amenities","Restaurant","Breakfast included"]],"Azure Bay Resort"],
+["school","School & Education","🎓","#2f7d4f","#12402a","Admissions, programmes and campus life.","Programmes",[["Primary","Grades 1–5","Activity-based"],["Middle","Grades 6–8","STEM labs"],["Senior","Grades 9–12","Streams offered"],["Campus","Sports & Arts","Clubs"]],"Greenfield Public School"],
+["gym","Gym & Fitness","🏋️","#d1400f","#1a1a1a","Memberships, classes, trainers.","Classes",[["Strength","Strength Training","Coach-led"],["Cardio","HIIT","45 min"],["Mind","Yoga","Morning batch"],["Plans","Membership Plans","Monthly / annual"]],"IronPulse Fitness"],
+["realestate","Real Estate","🏡","#3b5b92","#14203a","Property listings with filters.","Listings",[["Buy","3 BHK Apartment","Sample listing"],["Buy","Villa with Garden","Sample listing"],["Rent","2 BHK Flat","Sample listing"],["Rent","Office Space","Sample listing"]],"Keystone Properties"],
+["ecommerce","E-commerce","🛒","#6d3fc4","#2a1458","Catalogue, cart and checkout flow.","Products",[["Home","Ceramic Mug","₹ sample"],["Home","Wall Clock","₹ sample"],["Tech","Earbuds","₹ sample"],["Tech","Power Bank","₹ sample"]],"Cartly Store"],
+["coaching","Coaching Institute","📚","#b07a00","#4a3200","Courses, batches, results enquiry.","Courses",[["Foundation","Class 9–10","Weekday batch"],["Boards","Class 11–12","Science & Commerce"],["Entrance","JEE / NEET Prep","Weekend batch"],["Skills","Spoken English","Evening batch"]],"Pathway Academy"],
+["business","Professional Business","💼","#1d4ed8","#0b1b3a","Corporate profile, services, enquiries.","Services",[["Advisory","Business Consulting","Sample"],["Advisory","Accounting Support","Sample"],["Legal","Compliance Help","Sample"],["Team","Our People","Sample"]],"Apex Advisory"]];
+const SV=[["Custom Website Development","Tailored sites built around your goals."],["Business Website Design","Clear, professional company websites."],["E-commerce Development","Online stores with catalogues and checkout."],["Restaurant Websites","Menus, galleries and reservation enquiries."],["Salon Websites","Services, pricing and booking requests."],["Clinic Websites","Doctors, departments and appointment requests."],["Landing Pages","Focused single pages for a campaign."],["Website Redesign","Refresh an outdated site."],["Mobile Responsive Design","Layouts that work on every screen."],["Website Maintenance","Updates and fixes after launch."],["Website Security","Security-conscious development practices."],["SEO-Friendly Structure","Clean markup and metadata. No ranking guarantees."]];
+const FQ=[["What services does Noble Media provide?","Website design and development, redesigns, e-commerce, landing pages and maintenance."],["How much does a website cost?","It depends on scope. Contact us with your requirements for a transparent quote."],["How long does development take?","Timelines depend on size and how quickly feedback arrives. We agree an estimate up front."],["Will my website work on mobile?","Yes, we build responsive layouts for phones, tablets and desktops."],["Can you redesign my existing website?","Yes. Share your current site and goals."],["Can I request changes?","Yes, a review and revision stage is part of the process. Revision limits are set in the agreement."],["Do you provide maintenance?","Maintenance options are available; ask us for details."],["Will I own my website after delivery?","Ownership terms are written into the project agreement."],["Do you provide domain and hosting?","Please ask; we can discuss options for your project."],["How can I contact Noble Media?","Email "+EM+" or message @nobl.media_111 on Instagram."]];
+const $=s=>document.querySelector(s),app=$("#app");
+const mail=(s,b)=>"mailto:"+EM+"?subject="+encodeURIComponent(s)+"&body="+encodeURIComponent(b||"");
+const CTA='<a class="btn g" href="#contact">Want a Website Like This? Contact Us</a>';
+function home(){return `
+<div class="hero"><div class="w"><span class="tag">Noble Media</span><h1>Your Business Deserves More Than Just a Website.</h1>
+<p>We build powerful, professional, and responsive websites that help businesses establish their digital presence.</p>
+<a class="btn g" href="#contact">Get Your Website</a> <a class="btn" style="color:#fff;border-color:#fff;background:none" href="#demos">Explore Our Work</a>
+<div class="mock" aria-hidden="true"><div style="width:240px"><i></i><i></i><i></i><i></i></div><div style="width:130px"><i></i><i></i><i></i></div><div style="width:70px"><i></i><i></i></div></div></div></div>
+<section id="demos"><div class="w"><h2>Explore Our Website Designs</h2><p class="mu">Twelve sample sites, each styled for its industry. All businesses shown are fictional demonstrations.</p>
+<div class="grid">${D.map(d=>`<article class="card r"><div class="th" style="background:linear-gradient(135deg,${d[3]},${d[4]})" role="img" aria-label="${d[1]} demo preview">${d[2]}</div><h3>${d[1]} Website</h3><p class="mu">${d[5]}</p><a class="btn p" href="#demo-${d[0]}">View Live Demo</a> <a class="btn" href="#contact?${d[0]}" data-ind="${d[1]}">Get This Website</a></article>`).join("")}</div></div></section>
+<section id="services" class="alt"><div class="w"><h2>Services</h2><div class="grid">${SV.map(s=>`<div class="card r"><h3>${s[0]}</h3><p class="mu">${s[1]}</p><a href="#contact">Contact us →</a></div>`).join("")}</div></div></section>
+<section><div class="w"><h2>Why Choose Noble Media?</h2><div class="grid">${["Modern UI/UX","Responsive designs","Professional presentation","Clear communication","Transparent pricing","Industry-specific layouts","Security-conscious development","Ongoing maintenance options"].map(t=>`<div class="card r">✔ ${t}</div>`).join("")}</div></div></section>
+<section class="alt"><div class="w"><h2>How It Works</h2><div class="grid">${[["Discuss Your Requirements","Tell us about your business and goals."],["Design and Development","We design and build your site."],["Review and Revisions","You review it and request changes."],["Launch and Delivery","We launch and hand it over."]].map((s,i)=>`<div class="card r"><div class="tag">Step ${i+1}</div><h3>${s[0]}</h3><p class="mu">${s[1]}</p></div>`).join("")}</div></div></section>
+<section id="faq"><div class="w"><h2>FAQ</h2>${FQ.map(f=>`<details><summary>${f[0]}</summary><p class="mu">${f[1]}</p></details>`).join("")}</div></section>
+<section class="alt"><div class="w"><h2>Client Testimonials</h2><p class="mu">Client testimonials will be published here as verified feedback becomes available.</p></div></section>
+${contact()}`}
+function contact(){return `<section id="contact"><div class="w" style="max-width:700px"><h2>Want a Website Like This? Contact Us</h2>
+<p><a class="btn p" href="${mail("Website enquiry")}">Email us</a> <a class="btn" href="https://www.instagram.com/nobl.media_111/" target="_blank" rel="noopener">Instagram</a></p>
+<form id="f" novalidate><div class="row"><div><label for="n">Name *</label><input id="n" required autocomplete="name"></div><div><label for="b">Business name</label><input id="b"></div></div>
+<div class="row"><div><label for="e">Email *</label><input id="e" type="email" required autocomplete="email"></div><div><label for="p">Phone (optional)</label><input id="p" type="tel"></div></div>
+<label for="i">Industry</label><select id="i">${D.map(d=>`<option>${d[1]}</option>`).join("")}<option>Other</option></select>
+<label for="r">Project requirements *</label><textarea id="r" rows="4" required></textarea>
+<label style="display:flex;gap:8px"><input type="checkbox" id="c" style="width:auto" required> <span>I agree Noble Media may use these details only to respond to my enquiry. See the <a href="#privacy">Privacy Policy</a>.</span></label>
+<p id="st" role="status" class="mu"></p><button class="btn p" type="submit">Send enquiry</button></form>
+<p class="mu" style="font-size:13px">This form opens your email app with the message prepared; nothing is sent until you press Send there. A hosted form backend can be connected later.</p></div></section>`}
+function demo(id){const d=D.find(x=>x[0]===id);if(!d)return nf();const cats=["All",...new Set(d[7].map(i=>i[0]))];
+return `<div class="ban">Sample demonstration for “${d[9]}”: a fictional business. Not a real client.</div>
+<div style="background:linear-gradient(135deg,${d[3]},${d[4]});color:#fff;padding:70px 0"><div class="w"><a href="#demos" style="color:#fff">← All demos</a><h1 style="font-size:clamp(2rem,5vw,3rem);margin-top:16px">${d[2]} ${d[9]}</h1><p style="max-width:560px">Sample ${d[1].toLowerCase()} website: ${d[5]}</p></div></div>
+<section><div class="w"><h2>${d[6]}</h2><div class="chips" role="group" aria-label="Filter">${cats.map((c,i)=>`<button aria-pressed="${i==0}" data-c="${c}">${c}</button>`).join("")}</div>
+<div class="grid" id="it">${d[7].map(i=>`<div class="card" data-c="${i[0]}"><div class="tag">${i[0]}</div><h3>${i[1]}</h3><p class="mu">${i[2]}</p><a href="${mail("Demo enquiry: "+d[1],"I’m interested in a website like the "+d[1]+" demo.")}" class="btn">Sample enquiry</a></div>`).join("")}</div>
+<h2 style="margin-top:40px">Request a booking (sample)</h2><p class="mu">Demo only. This sample form does not contact any business.</p>
+<form class="demo" style="max-width:420px"><label for="dn">Your name</label><input id="dn"><label for="dd">Preferred date</label><input id="dd" type="date"><p id="dm" role="status" class="mu"></p><button class="btn p" type="submit" style="background:${d[3]}">Submit sample request</button></form>
+<p style="margin-top:36px">${CTA}</p></div></section>`}
+const LG={privacy:["Privacy Policy",["Data we collect: name, business name, email, optional phone, industry and project details you enter in the enquiry form. We collect only what is needed to reply.","Why: to respond to your enquiry and discuss your project. Use: by email, with Noble Media. Storage: in the email account of Noble Media.","Retention and deletion: details are kept only as long as needed to handle your enquiry or project, then deleted on request or when no longer needed. [CONFIRM RETENTION PERIOD]","Sharing: no sale of data. Email and hosting providers may process data on our behalf. [CONFIRM PROVIDERS]","Your rights under the Digital Personal Data Protection Act, 2023 and its rules (as notified): access, correction, erasure and grievance redressal. Contact: "+EM,"Also read with the Information Technology Act, 2000 and IT Rules, 2021, as applicable."]],
+terms:["Terms and Conditions",["Scope: website design, development and related services as agreed in a written proposal.","Payment: [ADD PAYMENT TERMS]. Timelines: estimated per project and depend on timely client feedback. Revisions: number agreed in the proposal.","Cancellation and refunds: [ADD CONDITIONS]. IP: ownership and licences are stated in each project agreement. Third-party software and hosting may have their own terms.","Liability is limited to fees paid for the relevant project, to the extent permitted by law.","Disputes: first by good-faith discussion, then as per the Indian Contract Act, 1872 and applicable law. [ADD JURISDICTION]"]],
+cookies:["Cookie Policy",["Essential storage: your theme and cookie choice, saved in your browser. Required for the site to work as you set it.","Analytics and advertising: none are used currently. If added later, they will stay off until you consent.","Change or withdraw consent anytime via “Cookie preferences” in the footer."]],
+grievance:["Grievance Redressal Policy",["Grievance Officer: [ADD VERIFIED NAME], Grievance Officer. Email: [ADD VERIFIED GRIEVANCE EMAIL]. Address: [ADD VERIFIED ADDRESS].","Submit a complaint by email with your name, contact details and issue.","Procedure: acknowledgement, review, response. Timelines: [CONFIRM per applicable law, e.g. IT Rules 2021 and Consumer Protection Act, 2019]."]]};
+function legal(k){const l=LG[k];return `<div class="ban">DRAFT: bracketed items must be completed and the policy reviewed by a qualified professional before publication. No compliance is certified.</div><section><div class="w" style="max-width:760px"><h1>${l[0]}</h1>${l[1].map(p=>`<p>${p}</p>`).join("")}</div></section>`}
+function nf(){return `<section><div class="w"><h1>404: Page not found</h1><p><a class="btn p" href="#home">Back home</a></p></div></section>`}
+function route(){const h=(location.hash||"#home").slice(1).split("?")[0];let v;
+if(h==="home"||["demos","services","faq","contact"].includes(h))v=home();else if(h.startsWith("demo-"))v=demo(h.slice(5));else if(LG[h])v=legal(h);else v=nf();
+app.innerHTML=v;$("#lk").classList.remove("open");$("#mb").setAttribute("aria-expanded","false");
+if(["demos","services","faq","contact"].includes(h)){const t=document.getElementById(h);t&&t.scrollIntoView()}else scrollTo(0,0);
+bind();document.title=h.startsWith("demo-")?"Demo – Noble Media":"Noble Media – Website Development Agency"}
+function bind(){
+document.querySelectorAll(".card.r").forEach(c=>{if("IntersectionObserver"in window){o.observe(c)}else c.classList.add("in")});
+document.querySelectorAll("[data-ind]").forEach(a=>a.onclick=()=>setTimeout(()=>{const s=$("#i");if(s)s.value=a.dataset.ind},60));
+document.querySelectorAll(".chips button").forEach(b=>b.onclick=()=>{document.querySelectorAll(".chips button").forEach(x=>x.setAttribute("aria-pressed",x===b));document.querySelectorAll("#it .card").forEach(c=>c.hidden=b.dataset.c!=="All"&&c.dataset.c!==b.dataset.c)});
+const dm=$("form.demo");if(dm)dm.onsubmit=e=>{e.preventDefault();$("#dm").textContent="Demo only: nothing was sent."};
+const f=$("#f");if(f)f.onsubmit=e=>{e.preventDefault();const st=$("#st"),v=id=>$("#"+id).value.trim();
+if(!v("n")||!v("r")||!/^\S+@\S+\.\S+$/.test(v("e"))||!$("#c").checked){st.textContent="Please fill name, a valid email, requirements, and tick the consent box.";return}
+st.textContent="Opening your email app. Press Send there to submit your enquiry.";
+location.href=mail("Website enquiry from "+v("n"),`Name: ${v("n")}\nBusiness: ${v("b")}\nEmail: ${v("e")}\nPhone: ${v("p")}\nIndustry: ${$("#i").value}\n\n${v("r")}`)}}
+const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");o.unobserve(e.target)}}));
+/* theme */
+const root=document.documentElement;
+try{const t=localStorage.getItem("nm-theme");if(t)root.dataset.theme=t}catch(e){}
+$("#th").onclick=()=>{const dark=root.dataset.theme?root.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;root.dataset.theme=dark?"light":"dark";try{localStorage.setItem("nm-theme",root.dataset.theme)}catch(e){}};
+$("#mb").onclick=()=>{const l=$("#lk");const x=l.classList.toggle("open");$("#mb").setAttribute("aria-expanded",x)};
+/* cookies: only essential storage exists; choice is stored */
+const ck=$("#ck");let cs=null;try{cs=localStorage.getItem("nm-consent")}catch(e){}
+if(!cs)ck.style.display="block";
+const save=v=>{try{localStorage.setItem("nm-consent",JSON.stringify(v))}catch(e){}ck.style.display="none"};
+$("#ac").onclick=()=>save({a:1,d:1});$("#rj").onclick=()=>save({a:0,d:0});
+$("#cu").onclick=()=>{$("#ckopt").hidden=false;$("#ckb").hidden=true};
+$("#sv").onclick=()=>save({a:$("#ana").checked,d:$("#adv").checked});
+$("#cp").onclick=e=>{e.preventDefault();ck.style.display="block";$("#ckopt").hidden=false;$("#ckb").hidden=true};
+const tp=$("#top");addEventListener("scroll",()=>tp.style.display=scrollY>600?"block":"none");tp.onclick=()=>scrollTo({top:0});
+$("#yr").textContent=new Date().getFullYear();
+addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
